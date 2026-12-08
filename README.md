@@ -1,74 +1,162 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sistema de Hotelaria — Grand Plaza
 
-## Getting Started
+Sistema web de gerenciamento hoteleiro desenvolvido para o **Hotel Grand Plaza**, com o objetivo de centralizar informações e apoiar as rotinas de administração de um hotel.
 
-First, run the development server:
+O projeto foi desenvolvido em equipe como atividade acadêmica da disciplina de **Programação Web**, passando pelas etapas de planejamento, modelagem, implementação e integração com banco de dados.
+
+## Demonstração
+
+A aplicação está publicada na Vercel:
+
+**[Acessar o Sistema de Hotelaria — Grand Plaza](https://sistema-hotelaria-phi.vercel.app/)**
+
+> O acesso às áreas internas depende de uma conta autenticada e de um perfil cadastrado no Supabase.
+
+## Funcionalidades
+
+### Dashboard
+- Visão geral da situação dos quartos.
+- Indicadores de ocupação e disponibilidade.
+- Acompanhamento de reservas, check-ins e check-outs do dia.
+- Resumo da receita diária registrada.
+- Gráfico histórico de ocupação com seleção de período.
+
+### Reservas
+- Consulta de disponibilidade de quartos por período.
+- Cadastro e consulta de reservas.
+- Associação entre hóspedes e quartos.
+- Cálculo de diárias e valores da hospedagem.
+- Acompanhamento dos status das reservas.
+
+### Hóspedes
+- Cadastro e consulta de hóspedes.
+- Armazenamento de informações cadastrais.
+- Registro de acompanhantes vinculados ao hóspede.
+
+### Quartos
+- Cadastro e consulta de quartos.
+- Informações como número, tipo, andar, capacidade e valor da diária.
+- Acompanhamento da situação: livre, ocupado, reservado ou em manutenção.
+
+### Financeiro
+- Registro e acompanhamento de receitas e despesas.
+- Organização por categorias.
+- Consulta de movimentações e indicadores financeiros.
+
+### Relatórios e acompanhamento
+- Visualização de indicadores operacionais.
+- Consulta de informações de acompanhamento, como solicitações, reclamações, ocorrências e sincronizações.
+
+### Conta e acesso
+- Autenticação integrada ao Supabase.
+- Área de perfil do usuário.
+- Controle de acesso conforme o perfil cadastrado (administrador ou colaborador).
+
+## Tecnologias utilizadas
+
+| Tecnologia | Utilização |
+| --- | --- |
+| [Next.js 16](https://nextjs.org/) | Framework da aplicação e rotas de API |
+| [React 19](https://react.dev/) | Construção das interfaces |
+| JavaScript | Lógica da aplicação |
+| [Tailwind CSS 4](https://tailwindcss.com/) | Estilização |
+| [Supabase](https://supabase.com/) | Banco de dados e autenticação |
+| [Vercel](https://vercel.com/) | Hospedagem e publicação |
+
+## Executar localmente
+
+### Pré-requisitos
+
+- [Node.js](https://nodejs.org/) instalado.
+- npm (incluído na instalação do Node.js).
+- Projeto configurado no Supabase.
+
+### 1. Clonar o repositório
+
+```bash
+git clone https://github.com/j0ao1220/sistema-hotelaria.git
+cd sistema-hotelaria
+```
+
+### 2. Instalar as dependências
+
+```bash
+npm install
+```
+
+### 3. Configurar as variáveis de ambiente
+
+Crie um arquivo chamado `.env.local` na raiz do projeto e adicione as credenciais do seu projeto Supabase:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=https://seu-projeto.supabase.co
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sua_chave_publicavel
+```
+
+Substitua os valores de exemplo pelos dados disponíveis nas configurações do seu projeto Supabase. **Não compartilhe credenciais privadas nem envie o arquivo `.env.local` para o Git.**
+
+### 4. Iniciar o servidor de desenvolvimento
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no navegador.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### 5. Gerar a versão de produção
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Para verificar a compilação de produção:
 
-## Learn More
+```bash
+npm run build
+npm run start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Estrutura geral
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+src/
+└── app/
+    ├── (sistema)/
+    │   ├── dashboard/
+    │   ├── financeiro/
+    │   ├── hospedes/
+    │   ├── quartos/
+    │   ├── relatorios/
+    │   ├── reservas/
+    │   ├── configuracoes/
+    │   ├── meu-perfil/
+    │   └── suporte/
+    ├── api/
+    │   ├── dashboard/
+    │   ├── hospedes/
+    │   ├── quartos/
+    │   ├── relatorios/
+    │   └── reservas/
+    └── lib/
+        └── supabase/
+            ├── auth.js
+            ├── client.js
+            └── server.js
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-=======
-# sistemahotel
-sistema de gerenciamento hotel
->>>>>>> 4b7bbfbe95a3734477f462219116bdec1b3ceedd
-=======
-# Sistema de Hotelaria
-
-## Descrição
-
-Sistema web desenvolvido para auxiliar no gerenciamento das operações de um hotel, centralizando informações relacionadas a hóspedes, quartos, reservas e demais processos hoteleiros.
-
-## Projeto
-
-Projeto acadêmico desenvolvido pela equipe Kernel para a disciplina de Programação Web.
-
-## Status
-
-🟡 Em planejamento
-
-### Fases do projeto
-
-- [x] Criação do repositório
-- [ ] Planejamento
-- [ ] Modelagem
-- [ ] Desenvolvimento
-- [ ] Testes e entrega
+A estrutura pode evoluir conforme a manutenção do projeto.
 
 ## Equipe
 
+Projeto acadêmico desenvolvido pela equipe **Kernel**:
+
 - Yuri Santana
 - Thalya Hadassa
-- Marcos Amûtaria 
+- Marcos Amûtaria
 - João Gabriel
 - Ákilla
 - Débora
->>>>>>> 40e717404fc5c5ba33bb5dc459098b468dcbc1e7
+
+## Observações
+
+Este projeto foi desenvolvido com finalidade acadêmica e demonstração de funcionalidades de gerenciamento hoteleiro. A disponibilidade de cada recurso depende da configuração do banco de dados e das permissões cadastradas no Supabase.
+
+---
+
+**Repositório:** [j0ao1220/sistema-hotelaria](https://github.com/j0ao1220/sistema-hotelaria)
