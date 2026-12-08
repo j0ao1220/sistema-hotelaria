@@ -65,52 +65,28 @@ A aplicação está publicada na Vercel:
 
 ## Executar localmente
 
-### Pré-requisitos
-
-- [Node.js](https://nodejs.org/) instalado.
-- npm (incluído na instalação do Node.js).
-- Projeto configurado no Supabase.
-
-### 1. Clonar o repositório
+**Pré-requisitos:** Node.js, npm e um projeto configurado no Supabase.
 
 ```bash
 git clone https://github.com/j0ao1220/sistema-hotelaria.git
 cd sistema-hotelaria
-```
-
-### 2. Instalar as dependências
-
-```bash
 npm install
 ```
 
-### 3. Configurar as variáveis de ambiente
-
-Crie um arquivo chamado `.env.local` na raiz do projeto e adicione as credenciais do seu projeto Supabase:
+Configure o arquivo `.env.local` com as credenciais do Supabase:
 
 ```env
-NEXT_PUBLIC_SUPABASE_URL=https://seu-projeto.supabase.co
-NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sua_chave_publicavel
+NEXT_PUBLIC_SUPABASE_URL=sua_url
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sua_chave
 ```
 
-Substitua os valores de exemplo pelos dados disponíveis nas configurações do seu projeto Supabase. **Não compartilhe credenciais privadas nem envie o arquivo `.env.local` para o Git.**
-
-### 4. Iniciar o servidor de desenvolvimento
+Inicie o projeto:
 
 ```bash
 npm run dev
 ```
 
-Abra [http://localhost:3000](http://localhost:3000) no navegador.
-
-### 5. Gerar a versão de produção
-
-Para verificar a compilação de produção:
-
-```bash
-npm run build
-npm run start
-```
+Acesse http://localhost:3000.
 
 ## Estrutura geral
 
